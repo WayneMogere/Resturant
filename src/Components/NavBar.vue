@@ -14,7 +14,7 @@ const isLoggedIn = JSON.parse(localStorage.getItem("signUpData"));
             <v-avatar to="/UserProfile" v-if="isLoggedIn"><span class="text-h5 text-white">A</span>
             </v-avatar>
 
-            <v-btn to="/Login"v-els>Login</v-btn>
+            <v-btn to="/Login" v-else>Login</v-btn>
            
       </v-app-bar>
 </template>
